@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MY_LIB") (type "KiCad") (uri "D:/Downloads/Kicad_library-master/Kicad_library-master/MY_LIB.pretty") (options "") (descr ""))
+)
