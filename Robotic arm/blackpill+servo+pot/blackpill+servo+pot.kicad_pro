@@ -648,7 +648,7 @@
         "uuid": "7e104909-0b45-4bb1-a85c-09e65f0bc729"
       }
     ],
-    "used_designators": "MCU1,J1-15,D1,C1-7,S1",
+    "used_designators": "MCU1,J1-15,Raw_Vin1,D1,C1-7,Expansion1,S1,Regulator1,Switch1",
     "variants": []
   },
   "sheets": [
